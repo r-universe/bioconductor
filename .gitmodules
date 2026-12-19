@@ -5,7 +5,3 @@
 [submodule "BiocManager"]
 	path = BiocManager
 	url = https://github.com/bioconductor/biocmanager
-[submodule "BiocParallel"]
-	path = BiocParallel
-	url = https://github.com/bioconductor/biocparallel
-	branch = RELEASE_3_24
